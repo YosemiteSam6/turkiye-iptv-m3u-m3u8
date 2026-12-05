@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-04 08:04:35 (TSİ)",
-  "total_unique_channels": 205,
-  "total_extended_entries": 444,
+  "updated_at": "2026-12-05 16:09:28 (TSİ)",
+  "total_unique_channels": 206,
+  "total_extended_entries": 445,
   "total_kids_channels": 12,
   "total_top50_channels": 49,
   "category_counts": {
-    "TÜM KANALLAR (A-Z Sıralı)": 205,
+    "TÜM KANALLAR (A-Z Sıralı)": 206,
     "TOP 50": 49,
     "Çocuk": 12,
     "Haber": 28,
-    "Spor": 12,
+    "Spor": 10,
     "Belgesel": 4,
     "Müzik": 21,
     "Sinema & Dizi": 10,
     "Kültür & Dini": 16,
-    "Yerel": 87
+    "Yerel": 89
   },
   "epg_source": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
   "playlists": {
@@ -651,6 +651,14 @@
       "is_verified": false
     },
     {
+      "name": "KTV Konya",
+      "category": "Yerel",
+      "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EKK%3C/text%3E%3C/svg%3E",
+      "epg_id": "",
+      "url": "https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "Life TV",
       "category": "Yerel",
       "logo": "https://i.ibb.co/9hCVNks/life-tv.png",
@@ -680,14 +688,6 @@
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E",
       "epg_id": "",
       "url": "https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum",
-      "is_verified": false
-    },
-    {
-      "name": "Muğla Türk TV",
-      "category": "Yerel",
-      "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMTT%3C/text%3E%3C/svg%3E",
-      "epg_id": "",
-      "url": "https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8",
       "is_verified": false
     },
     {
@@ -771,6 +771,14 @@
       "is_verified": false
     },
     {
+      "name": "Ordu Bel TV",
+      "category": "Yerel",
+      "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EOBT%3C/text%3E%3C/svg%3E",
+      "epg_id": "",
+      "url": "https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "DAMAR TV",
       "category": "Müzik",
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EDT%3C/text%3E%3C/svg%3E",
@@ -840,6 +848,14 @@
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EGST%3C/text%3E%3C/svg%3E",
       "epg_id": "",
       "url": "https://tvsms.club/tv.php?kanal=genctv&file=.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "SAGLIK CHANEL",
+      "category": "Yerel",
+      "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ESC%3C/text%3E%3C/svg%3E",
+      "epg_id": "",
+      "url": "https://live.euromediacenter.com/saglikchannel/tracks-v1a1/mono.m3u8",
       "is_verified": false
     },
     {
@@ -1147,14 +1163,6 @@
       "is_verified": false
     },
     {
-      "name": "ARAS TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/JsDCyWG.png",
-      "epg_id": "",
-      "url": "https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "Bodrum Kent TV",
       "category": "Yerel",
       "logo": "https://static.daktilo.com/sites/1600/uploads/2024/07/27/social.png",
@@ -1347,11 +1355,27 @@
       "is_verified": false
     },
     {
+      "name": "A Para",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/GjHnq0c.png",
+      "epg_id": "A.PARA.tr",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "Altas TV",
       "category": "Yerel",
       "logo": "https://i.imgur.com/XaJ7fp6.png",
       "epg_id": "",
       "url": "https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "Aras TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/JsDCyWG.png",
+      "epg_id": "",
+      "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8",
       "is_verified": false
     },
     {
@@ -1368,14 +1392,6 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
       "epg_id": "",
       "url": "https://nord.ayakkabiparti.lol/bbc/index.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "beIN Sports 1 Turk",
-      "category": "Spor",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
-      "epg_id": "",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
       "is_verified": false
     },
     {
@@ -1531,14 +1547,6 @@
       "is_verified": false
     },
     {
-      "name": "MTurk TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/xj1gvrq.png",
-      "epg_id": "",
-      "url": "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "Pati TV",
       "category": "Yerel",
       "logo": "https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png",
@@ -1552,6 +1560,14 @@
       "logo": "https://i.imgur.com/XSL1gd7.png",
       "epg_id": "POWER.TV.HD.tr",
       "url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "RTG int.",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/ZpUNou4.png",
+      "epg_id": "",
+      "url": "http://213.91.179.28:8000/play/a0bw",
       "is_verified": false
     },
     {
@@ -1592,14 +1608,6 @@
       "logo": "https://i.imgur.com/u02FSgI.png",
       "epg_id": "",
       "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "TRT 3",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/JrWFwBd.png",
-      "epg_id": "TRT.3.-..SPOR.tr",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
       "is_verified": false
     },
     {
