@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 17:57:22 (TSİ)",
-  "total_unique_channels": 211,
-  "total_extended_entries": 456,
+  "updated_at": "2026-12-08 18:20:10 (TSİ)",
+  "total_unique_channels": 210,
+  "total_extended_entries": 454,
   "total_kids_channels": 12,
   "total_top50_channels": 49,
   "category_counts": {
-    "TÜM KANALLAR (A-Z Sıralı)": 211,
+    "TÜM KANALLAR (A-Z Sıralı)": 210,
     "TOP 50": 49,
     "Çocuk": 12,
     "Haber": 29,
@@ -13,7 +13,7 @@
     "Belgesel": 5,
     "Müzik": 21,
     "Sinema & Dizi": 10,
-    "Kültür & Dini": 16,
+    "Kültür & Dini": 15,
     "Yerel": 92
   },
   "epg_source": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
@@ -1115,14 +1115,6 @@
       "is_verified": false
     },
     {
-      "name": "Rehber TV",
-      "category": "Kültür & Dini",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/rehber-tv-tr.png",
-      "epg_id": "",
-      "url": "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "MC TV",
       "category": "Yerel",
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E",
@@ -1379,6 +1371,14 @@
       "is_verified": false
     },
     {
+      "name": "Agro TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/ls9NLa4.png",
+      "epg_id": "",
+      "url": "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "Altas TV",
       "category": "Yerel",
       "logo": "https://i.imgur.com/XaJ7fp6.png",
@@ -1392,14 +1392,6 @@
       "logo": "https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",
       "epg_id": "",
       "url": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "ATV Avrupa",
-      "category": "Yerel",
-      "logo": "https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png",
-      "epg_id": "",
-      "url": "https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8",
       "is_verified": false
     },
     {
