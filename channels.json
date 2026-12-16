@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16 03:09:57 (TSİ)",
+  "updated_at": "2026-12-16 18:14:36 (TSİ)",
   "total_unique_channels": 210,
-  "total_extended_entries": 453,
+  "total_extended_entries": 452,
   "total_kids_channels": 12,
   "total_top50_channels": 49,
   "category_counts": {
@@ -9,7 +9,7 @@
     "TOP 50": 49,
     "Çocuk": 12,
     "Haber": 28,
-    "Spor": 12,
+    "Spor": 11,
     "Belgesel": 5,
     "Müzik": 20,
     "Sinema & Dizi": 9,
@@ -915,6 +915,14 @@
       "is_verified": false
     },
     {
+      "name": "TJK TV",
+      "category": "Spor",
+      "logo": "https://i.ibb.co/PrkXrRn/tjk-tv.png",
+      "epg_id": "",
+      "url": "https://tjktv-live.tjk.org/tjktv_1080p.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "TurkHaber TV",
       "category": "Haber",
       "logo": "https://i.ibb.co/ySv65wg/turk-haber.png",
@@ -1443,6 +1451,14 @@
       "is_verified": false
     },
     {
+      "name": "EuroStar",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/kb165Ot.png",
+      "epg_id": "",
+      "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
+      "is_verified": false
+    },
+    {
       "name": "Finans Turk TV",
       "category": "Haber",
       "logo": "https://i.ibb.co/wBwmB1T/iY0osc7.png",
@@ -1619,27 +1635,11 @@
       "is_verified": false
     },
     {
-      "name": "TJK TV",
-      "category": "Spor",
-      "logo": "https://i.imgur.com/3zHdkYG.png",
-      "epg_id": "",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "Trabzon Buyuksehir Belediyesi TV",
       "category": "Yerel",
       "logo": "https://tbbweb.tv/img/logo.png",
       "epg_id": "",
       "url": "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "TRT 3",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/JrWFwBd.png",
-      "epg_id": "TRT.3.-..SPOR.tr",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
       "is_verified": false
     },
     {
